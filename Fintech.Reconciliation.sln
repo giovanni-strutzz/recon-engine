@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{588B3EF1-1191-4E5A-937F-6619CA9B45DB}"
+	ProjectSection(SolutionItems) = preProject
+		src\init-aws.sh = src\init-aws.sh
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fintech.Reconciliation.Domain", "src\Fintech.Reconciliation.Domain\Fintech.Reconciliation.Domain.csproj", "{831EFC92-30EF-4098-AD68-B549D5C6D67D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fintech.Reconciliation.Application", "src\Fintech.Reconciliation.Application\Fintech.Reconciliation.Application.csproj", "{DEE1BAC0-E92B-403B-8DF4-710C8553CA34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fintech.Reconciliation.Infrastructure", "src\Fintech.Reconciliation.Infrastructure\Fintech.Reconciliation.Infrastructure.csproj", "{23FAD936-E274-456B-B079-9E616F4CB124}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fintech.Reconciliation.Worker", "src\Fintech.Reconciliation.Worker\Fintech.Reconciliation.Worker.csproj", "{C5D71633-239D-44EB-959B-16CF8AF495ED}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{89C7EBF4-CBFD-439C-B398-2906F074FA88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fintech.Reconciliation.Tests", "tests\Fintech.Reconciliation.Tests\Fintech.Reconciliation.Tests.csproj", "{A205479D-9A0F-4232-9B19-00FF9628957B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{831EFC92-30EF-4098-AD68-B549D5C6D67D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{831EFC92-30EF-4098-AD68-B549D5C6D67D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{831EFC92-30EF-4098-AD68-B549D5C6D67D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{831EFC92-30EF-4098-AD68-B549D5C6D67D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEE1BAC0-E92B-403B-8DF4-710C8553CA34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEE1BAC0-E92B-403B-8DF4-710C8553CA34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEE1BAC0-E92B-403B-8DF4-710C8553CA34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEE1BAC0-E92B-403B-8DF4-710C8553CA34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23FAD936-E274-456B-B079-9E616F4CB124}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23FAD936-E274-456B-B079-9E616F4CB124}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23FAD936-E274-456B-B079-9E616F4CB124}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23FAD936-E274-456B-B079-9E616F4CB124}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5D71633-239D-44EB-959B-16CF8AF495ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5D71633-239D-44EB-959B-16CF8AF495ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5D71633-239D-44EB-959B-16CF8AF495ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5D71633-239D-44EB-959B-16CF8AF495ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A205479D-9A0F-4232-9B19-00FF9628957B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A205479D-9A0F-4232-9B19-00FF9628957B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A205479D-9A0F-4232-9B19-00FF9628957B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A205479D-9A0F-4232-9B19-00FF9628957B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{831EFC92-30EF-4098-AD68-B549D5C6D67D} = {588B3EF1-1191-4E5A-937F-6619CA9B45DB}
+		{DEE1BAC0-E92B-403B-8DF4-710C8553CA34} = {588B3EF1-1191-4E5A-937F-6619CA9B45DB}
+		{23FAD936-E274-456B-B079-9E616F4CB124} = {588B3EF1-1191-4E5A-937F-6619CA9B45DB}
+		{C5D71633-239D-44EB-959B-16CF8AF495ED} = {588B3EF1-1191-4E5A-937F-6619CA9B45DB}
+		{A205479D-9A0F-4232-9B19-00FF9628957B} = {89C7EBF4-CBFD-439C-B398-2906F074FA88}
+	EndGlobalSection
+EndGlobal
